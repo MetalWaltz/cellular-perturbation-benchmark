@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="660" height="403" preserveAspectRatio="xMinYMin meet" viewBox="0 0 660 403" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="660" height="403"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-403)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="43" y="383" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,766) scale(1,-1)">A  Expression Pearson</text>
+			<path d="M 58,240 L 313,240 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="237.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,474) scale(1,-1)">0.970</text>
+			<path d="M 58,261.666667 L 313,261.666667 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="258.6666666666667" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,517) scale(1,-1)">0.975</text>
+			<path d="M 58,283.333333 L 313,283.333333 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="280.3333333333333" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,560) scale(1,-1)">0.980</text>
+			<path d="M 58,305 L 313,305 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="302.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,604) scale(1,-1)">0.985</text>
+			<path d="M 58,326.666667 L 313,326.666667 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="323.6666666666667" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,647) scale(1,-1)">0.990</text>
+			<path d="M 58,348.333333 L 313,348.333333 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="345.3333333333333" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,690) scale(1,-1)">0.995</text>
+			<path d="M 58,370 L 313,370 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="33.0" y="367.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,734) scale(1,-1)">1.000</text>
+			<text x="72.65899999999999" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">No change</text>
+			<circle cx="82.875" cy="288.4029204423605" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="86.375" cy="264.73493546119084" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="89.875" cy="291.3160667346579" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="93.375" cy="298.30705099277844" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="96.875" cy="282.7998327887694" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 77.875,285.112161 L 101.875,285.112161 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="135.297" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">Train mean</text>
+			<circle cx="146.625" cy="320.3387294005108" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="150.125" cy="301.477150005954" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="153.625" cy="319.03329886341396" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="157.125" cy="324.535673210526" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="160.625" cy="317.314108632348" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 141.625,316.539792 L 165.625,316.539792 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="203.375" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">Additive</text>
+			<circle cx="210.375" cy="349.0284906427156" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="213.875" cy="340.6831515244255" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="217.375" cy="351.31632373340125" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="220.875" cy="353.68358649475056" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="224.375" cy="352.3055305599447" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 205.375,349.403417 L 229.375,349.403417 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="271.569" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">Ridge</text>
+			<circle cx="274.125" cy="355.36991573508465" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="277.625" cy="353.93736371088556" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="281.125" cy="355.95314417755486" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="284.625" cy="359.18363296219604" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="288.125" cy="356.64338039294336" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 269.125,356.217487 L 293.125,356.217487 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="368" y="383" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,766) scale(1,-1)">B  Control-referenced Pearson</text>
+			<path d="M 383,240 L 638,240 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="363.336" y="237.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,474) scale(1,-1)">-1.0</text>
+			<path d="M 383,272.5 L 638,272.5 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="363.336" y="269.5" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,539) scale(1,-1)">-0.5</text>
+			<path d="M 383,305 L 638,305 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="366.0" y="302.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,604) scale(1,-1)">0.0</text>
+			<path d="M 383,337.5 L 638,337.5 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="366.0" y="334.5" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,669) scale(1,-1)">0.5</text>
+			<path d="M 383,370 L 638,370 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="366.0" y="367.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,734) scale(1,-1)">1.0</text>
+			<text x="397.659" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">No change</text>
+			<text x="397.991" y="254" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,508) scale(1,-1)">Undefined</text>
+			<text x="460.297" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">Train mean</text>
+			<circle cx="471.625" cy="347.92479567302985" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="475.125" cy="347.33956025342127" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="478.625" cy="345.7521358770898" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="482.125" cy="347.14117793789205" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="485.625" cy="350.0378430823008" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 466.625,347.639103 L 490.625,347.639103 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="528.375" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">Additive</text>
+			<circle cx="535.375" cy="364.0375018884313" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="538.875" cy="364.3901163631024" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="542.375" cy="364.62931338035673" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="545.875" cy="364.05374116949747" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="549.375" cy="364.7098509887579" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 530.375,364.364105 L 554.375,364.364105 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="596.569" y="225" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,450) scale(1,-1)">Ridge</text>
+			<circle cx="599.125" cy="364.3383098349514" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="602.625" cy="365.4908148910611" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="606.125" cy="365.026043912132" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="609.625" cy="364.1348530045847" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="613.125" cy="365.3692659402457" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 594.125,364.871858 L 618.125,364.871858 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="43" y="191" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,382) scale(1,-1)">C  Training-mean-centred delta Pearson</text>
+			<path d="M 58,48 L 313,48 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="38.336" y="45.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,90) scale(1,-1)">-1.0</text>
+			<path d="M 58,80.5 L 313,80.5 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="38.336" y="77.5" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,155) scale(1,-1)">-0.5</text>
+			<path d="M 58,113 L 313,113 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="41.0" y="110.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,220) scale(1,-1)">0.0</text>
+			<path d="M 58,145.5 L 313,145.5 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="41.0" y="142.5" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,285) scale(1,-1)">0.5</text>
+			<path d="M 58,178 L 313,178 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="41.0" y="175.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,350) scale(1,-1)">1.0</text>
+			<text x="72.65899999999999" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">No change</text>
+			<circle cx="82.875" cy="101.53904738279005" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="86.375" cy="100.88511041329757" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="89.875" cy="105.31888658147167" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="93.375" cy="107.5600161886629" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="96.875" cy="94.77158555044642" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 77.875,102.014929 L 101.875,102.014929 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="135.297" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">Train mean</text>
+			<text x="136.74099999999999" y="62" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,124) scale(1,-1)">Undefined</text>
+			<text x="203.375" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">Additive</text>
+			<circle cx="210.375" cy="166.43538949975533" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="213.875" cy="165.56731484938447" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="217.375" cy="165.60297189192227" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="220.875" cy="165.37575117030156" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="224.375" cy="166.97967889434432" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 205.375,165.992221 L 229.375,165.992221 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="271.569" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">Ridge</text>
+			<circle cx="274.125" cy="167.00230237985357" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="277.625" cy="169.2076765655068" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="281.125" cy="167.37114044013686" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="284.625" cy="166.57674680257728" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="288.125" cy="168.90383923441607" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 269.125,167.812341 L 293.125,167.812341 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="368" y="191" style="font-family: Helvetica-Bold; font-size: 11px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,382) scale(1,-1)">D  Interaction residual RMSE</text>
+			<path d="M 383,48 L 638,48 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="358.0" y="45.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,90) scale(1,-1)">0.000</text>
+			<path d="M 383,80.5 L 638,80.5 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="358.0" y="77.5" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,155) scale(1,-1)">0.050</text>
+			<path d="M 383,113 L 638,113 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="358.0" y="110.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,220) scale(1,-1)">0.100</text>
+			<path d="M 383,145.5 L 638,145.5 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="358.0" y="142.5" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,285) scale(1,-1)">0.150</text>
+			<path d="M 383,178 L 638,178 Z" style="stroke: rgb(85%,89%,90%); stroke-linecap: butt; stroke-width: 0.65;"/>
+			<text x="358.0" y="175.0" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,350) scale(1,-1)">0.200</text>
+			<text x="397.659" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">No change</text>
+			<circle cx="407.875" cy="165.2837972257559" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="411.375" cy="171.26704679758996" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="414.875" cy="165.7581431639179" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="418.375" cy="157.29886093949702" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="421.875" cy="175.89359024258485" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 402.875,167.100288 L 426.875,167.100288 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="460.297" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">Train mean</text>
+			<circle cx="471.625" cy="136.38714310537125" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="475.125" cy="141.80292970279118" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="478.625" cy="139.1618686575979" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="482.125" cy="131.58190214964588" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="485.625" cy="141.91685574782088" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 466.625,138.17014 L 490.625,138.17014 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="528.375" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">Additive</text>
+			<circle cx="535.375" cy="105.11795296482009" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="538.875" cy="111.73767008749658" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="542.375" cy="104.43018241157054" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="545.875" cy="99.877023581135" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="549.375" cy="103.5298177422591" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 530.375,104.938529 L 554.375,104.938529 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="596.569" y="33" style="font-family: Times-Roman; font-size: 8px;fill: rgb(8%,16%,21%); stroke:none;" transform="translate(0,66) scale(1,-1)">Ridge</text>
+			<circle cx="599.125" cy="95.43233556819604" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="602.625" cy="94.9549341692719" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="606.125" cy="96.20119535247925" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="609.625" cy="90.5028193389551" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<circle cx="613.125" cy="96.32983622500693" r="2.7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,54%); fill-rule: evenodd;"/>
+			<path d="M 594.125,94.684224 L 618.125,94.684224 Z" style="stroke: rgb(8%,16%,21%); stroke-linecap: butt; stroke-width: 1.4;"/>
+		</g>
+	</g>
+</svg>

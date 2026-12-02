@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the companion manuscript."
+title: "Norman K562 holdout reproducibility materials"
+type: software
+version: 1.0.0
+authors:
+  - family-names: Kou
+    given-names: Ronghao
+    orcid: https://orcid.org/0009-0006-0756-5209
+  - family-names: Zhao
+    given-names: Shuya
+    orcid: https://orcid.org/0009-0008-1785-3807
+  - family-names: Zhao
+    given-names: Yu
+    orcid: https://orcid.org/0000-0002-1242-2257
+    email: zhaoyu@irm-cams.ac.cn
+preferred-citation:
+  type: manuscript
+  title: "Predicting cellular perturbation responses across single cells and spatial contexts"
+  authors:
+    - family-names: Kou
+      given-names: Ronghao
+    - family-names: Zhao
+      given-names: Shuya
+    - family-names: Zhao
+      given-names: Yu
